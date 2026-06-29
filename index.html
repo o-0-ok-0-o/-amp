@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Летнее пожелание</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="screen">
+      <section class="panel panel-home" aria-labelledby="page-title">
+        <div class="badge">Лагерь 2026</div>
+        <div class="camp-mark" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <h1 id="page-title">Открой свое пожелание</h1>
+        <p class="lead">Введите личный код с карточки, чтобы увидеть теплое послание.</p>
+
+        <form class="code-form" id="codeForm" novalidate>
+          <label for="codeInput">Код</label>
+          <div class="input-row">
+            <input
+              id="codeInput"
+              name="code"
+              type="text"
+              autocomplete="one-time-code"
+              inputmode="text"
+              placeholder="Например: SUN-001"
+              maxlength="24"
+              required
+            />
+            <button type="submit" style="z-index: 100;">Открыть</button>
+          </div>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
